@@ -1,0 +1,227 @@
+﻿word,category,pos,english,romanagari
+अच्छ,adjectives,adjstem,good (stem),achchh
+छोट,adjectives,adjstem,small (stem),chhot
+धीम,adjectives,adjstem,slow (stem),dhim
+नय,adjectives,adjstem,new (stem),ny
+पुरान,adjectives,adjstem,old (stem),puran
+बुर,adjectives,adjstem,bad (stem),bur
+लंब,adjectives,adjstem,long (stem),lnb
+सुंदर,adjectives,adjstem,beautiful (stem),sundr
+अगर,builder,conj,if,agr
+आ,builder,suffix,past perfective masc sg,aa
+इं,builder,suffix,past perfective fem pl,in
+ई,builder,suffix,past perfective fem sg,ii
+ए,builder,suffix,past perfective masc pl,e
+और,builder,conj,and,aur
+का,builder,postposition,of (m sg),ka
+का,builder,suffix,of (masc),ka
+की,builder,postposition,of (f),ki
+की,builder,suffix,of (fem),ki
+के,builder,postposition,of (pl/obl),ke
+के,builder,suffix,of (pl),ke
+को,builder,postposition,to,ko
+को,builder,postposition,to/for,ko
+क्योंकि,builder,conj,because,kyonki
+तक,builder,postposition,until,tk
+तक,builder,postposition,until/up to,tk
+ता,builder,suffix,habitual masculine singular ending,ta
+ती,builder,suffix,habitual feminine singular ending,ti
+ते,builder,suffix,habitual masculine plural ending,te
+था,builder,aux,was (m sg),tha
+थी,builder,aux,was (f sg),thi
+थीं,builder,aux,were (f pl),thin
+थे,builder,aux,were (m pl),the
+नहीं,builder,particle,not,nhin
+ना,builder,suffix,"infinitive ending (""to …"")",na
+पर,builder,postposition,on/at,pr
+पर,builder,postposition,on/at,pr
+भी,builder,particle,also,bhi
+में,builder,postposition,in,men
+रहा,builder,participle,masculine singular continuous,rha
+रही,builder,participle,feminine singular continuous,rhi
+रहे,builder,participle,masculine plural continuous,rhe
+रा,builder,suffix,possessive ending masc sg,ra
+री,builder,suffix,possessive ending fem sg,ri
+रे,builder,suffix,possessive ending masc pl,re
+लेकिन,builder,conj,but,lekin
+से,builder,postposition,from/with,se
+से,builder,postposition,from/with/by,se
+हाँ,builder,particle,yes,han
+ही,builder,particle,just/only (emphasis),hi
+हूँ,builder,aux,am (1st person),hun
+है,builder,aux,is,hai
+हैं,builder,aux,are (plural/formal),hain
+हो,builder,aux,are,ho
+ा,adjectives,suffix,masculine singular adjective ending,a
+ी,adjectives,suffix,feminine singular adjective ending,i
+ूँगा,builder,suffix,future 1st person masc sg,unga
+ूँगी,builder,suffix,future 1st person fem sg,ungi
+े,builder,suffix,masculine plural/polite adjective ending,e
+ेगा,builder,suffix,future 3rd person masc sg,ega
+ेगी,builder,suffix,future 3rd person fem sg,egi
+ेंगी,builder,suffix,future fem pl,engi
+ेंगे,builder,suffix,future masc pl,enge
+आंसू,ghalib,noun,tear,aansu
+आह,ghalib,noun,sigh,aah
+इश्क़,ghalib,noun,love,ishk
+उम्र,ghalib,noun,life,umr
+क़िस्मत,ghalib,noun,fate,kismt
+ख़याल,ghalib,noun,thought,khyal
+ख़ुमार,ghalib,noun,intoxication,khumar
+ख़ून,ghalib,noun,blood,khun
+ख़्याल,ghalib,noun,thought,khyal
+ख़्वाब,ghalib,noun,dream,khvab
+ग़म,ghalib,noun,sorrow,gm
+चाँद,ghalib,noun,moon,chand
+ज़ख़्म,ghalib,noun,wound,jkhm
+जहाँ,ghalib,noun,world,jhan
+जाम,ghalib,noun,goblet,jam
+जिगर,ghalib,noun,liver (metaphor for courage),jigr
+जुदाई,ghalib,noun,separation,judaii
+तक़दीर,ghalib,noun,destiny,tkdir
+दिल,ghalib,noun,heart,dil
+नज़र,ghalib,noun,gaze,njr
+परवाना,ghalib,noun,moth,prvana
+फ़िराक़,ghalib,noun,separation,phirak
+बादल,ghalib,noun,cloud,badl
+मय,ghalib,noun,wine (poetic),my
+मायूस,ghalib,adj,despairing,mayus
+मैख़ाना,ghalib,noun,tavern,maikhana
+मोहब्बत,ghalib,noun,affection,mohbbt
+मौत,ghalib,noun,death,maut
+रात,ghalib,noun,night,rat
+वफ़ा,ghalib,noun,fidelity,vpha
+विसाल,ghalib,noun,union,visal
+शमा,ghalib,noun,candle,shma
+शराब,ghalib,noun,wine,shrab
+साक़ी,ghalib,noun,cupbearer,saki
+साया,ghalib,noun,shade,saya
+साया,ghalib,noun,shadow,saya
+सितारा,ghalib,noun,star,sitara
+सुबह,ghalib,noun,morning,subh
+हकीकत,ghalib,noun,reality,hkikt
+हिज्र,ghalib,noun,separation,hijr
+सहरा,ghalib,noun,desert,shra
+बयाबान,ghalib,noun,wilderness,byaban
+फ़लक,ghalib,noun,sky/heavens,phlk
+आसमान,ghalib,noun,sky,aasman
+कायनात,ghalib,noun,universe,kaynat
+जहानाँ,ghalib,noun,the world (poetic),jhanan
+दीवान,ghalib,noun,poetry collection/madman,divan
+ग़ज़ल,ghalib,noun,lyric poem,gjl
+शायर,ghalib,noun,poet,shayr
+शायरी,ghalib,noun,poetry,shayri
+ख़ामोशी,ghalib,noun,silence,khamoshi
+निशाँ,ghalib,noun,trace/mark,nishan
+सन्नाटा,ghalib,noun,stillness,snnata
+चुप,ghalib,noun,quiet,chup
+फ़लकनशीं,ghalib,adj,exalted (seated in heavens),phlknshin
+आशियाँ,ghalib,noun,nest/home,aashiyan
+बाग़,ghalib,noun,garden,bag
+गुल,ghalib,noun,flower/rose,gul
+गुलशन,ghalib,noun,garden of flowers,gulshn
+चमन,ghalib,noun,garden,chmn
+बुलबुल,ghalib,noun,nightingale,bulbul
+गुलाब,ghalib,noun,rose,gulab
+गुलिस्ताँ,ghalib,noun,rose-garden,gulistan
+ख़ुशबू,ghalib,noun,fragrance,khushbu
+बू,ghalib,noun,scent,bu
+परदा,ghalib,noun,veil/curtain,prda
+रुख़,ghalib,noun,face,rukh
+हुस्न,ghalib,noun,beauty,husn
+ज़ुल्फ़,ghalib,noun,curl/lock of hair,julph
+आँचल,ghalib,noun,veil/edge of cloth,aanchl
+आशिक़,ghalib,noun,lover,aashik
+माशूक़,ghalib,noun,beloved,mashuk
+वादा,ghalib,noun,promise,vada
+ख़िलाफ़,ghalib,adj,against/contrary,khilaफ़
+गुनाह,ghalib,noun,sin,gunah
+सज़ा,ghalib,noun,punishment,sja
+दुआ,ghalib,noun,prayer,duaa
+फ़रियाद,ghalib,noun,lament,phriyad
+इल्तिज़ा,ghalib,noun,supplication/request,iltija
+आप,pronouns,pronoun,you (formal),aap
+इन,pronouns,oblique,these (oblique base),in
+उन,pronouns,oblique,those (oblique base),un
+उस,pronouns,oblique,him/her/that (oblique base),us
+कब,pronouns,pronoun,when,kb
+कहाँ,pronouns,pronoun,where,khan
+कैसे,pronouns,pronoun,how,kaise
+कौन,pronouns,pronoun,who,kaun
+क्या,pronouns,pronoun,what,kya
+क्यों,pronouns,pronoun,why,kyon
+तुझ,pronouns,oblique,you (intimate oblique base),tujh
+तुम,pronouns,pronoun,you,tum
+तुम्हा,pronouns,stem,"your (stem,  neutral)",tumha
+तू,pronouns,pronoun,you (intimate),tu
+ते,pronouns,stem,"your (stem, intimate)",te
+मुझ,pronouns,oblique,me (oblique base),mujh
+मे,pronouns,stem,my (stem),me
+मैं,pronouns,pronoun,I,main
+यह,pronouns,pronoun,this,yh
+ये,pronouns,pronoun,these,ye
+वह,pronouns,pronoun,that,vh
+वे,pronouns,pronoun,those,ve
+हम,pronouns,pronoun,we,hm
+जा,verbs,verb,go,ja
+आ,verbs,verb,come,aa
+कर,verbs,verb,do/make,kr
+ले,verbs,verb,take,le
+दे,verbs,verb,give,de
+ख़ा,verbs,verb,eat,kha
+पी,verbs,verb,drink,pi
+चल,verbs,verb,walk/move,chl
+बैठ,verbs,verb,sit,baith
+सो,verbs,verb,sleep,so
+जाग,verbs,verb,wake up,jag
+पढ़,verbs,verb,read/study,pdh
+लिख,verbs,verb,write,likh
+देख,verbs,verb,see/watch,dekh
+सुन,verbs,verb,listen/hear,sun
+बोल,verbs,verb,speak/say,bol
+खोल,verbs,verb,open,khol
+बंद,verbs,verb,close/shut,bnd
+रख,verbs,verb,keep/put,rkh
+चाह,verbs,verb,want,chah
+सोच,verbs,verb,think,soch
+जान,verbs,verb,know,jan
+माना,verbs,verb,believe/agree,mana
+भूल,verbs,verb,forget,bhul
+याद,verbs,verb,remember,yad
+हँस,verbs,verb,laugh,hns
+रो,verbs,verb,cry,ro
+डर,verbs,verb,fear,dr
+प्यार,verbs,verb,love,pyar
+उठ,verbs,verb,rise/get up,uth
+गिर,verbs,verb,fall,gir
+भाग,verbs,verb,run,bhag
+तोड़,verbs,verb,break,toड़
+बना,verbs,verb,make/build,bna
+पकड़,verbs,verb,hold/catch,pkड़
+छोड़,verbs,verb,leave/let go,chhoड़
+लगा,verbs,verb,attach/apply/feel,lga
+भूख,adjectives,adjstem,hungry (stem),bhukh
+प्यास,adjectives,adjstem,thirsty (stem),pyas
+मीठ,adjectives,adjstem,sweet (stem),mith
+कड़व,adjectives,adjstem,bitter (stem),kdv
+खट्ट,adjectives,adjstem,sour (stem),khtt
+गोर,adjectives,adjstem,fair (stem),gor
+काल,adjectives,adjstem,dark (stem),kal
+ऊँच,adjectives,adjstem,high/tall (stem),uunch
+नीच,adjectives,adjstem,low (stem),nich
+चौड़,adjectives,adjstem,wide (stem),chaud
+सस्त,adjectives,adjstem,cheap (stem),sst
+महँग,adjectives,adjstem,expensive (stem),mhng
+खुश,adjectives,adj,happy,khush
+ग़मगीन,adjectives,adj,sad,gmgin
+शांत,adjectives,adj,calm,shant
+बेचैन,adjectives,adj,restless,bechain
+साहसी,adjectives,adj,brave,sahsi
+कमज़ोर,adjectives,adj,weak,kmjor
+मज़बूत,adjectives,adj,strong,mjbut
+सही,adjectives,adj,correct,shi
+ग़लत,adjectives,adj,wrong,glt
+आसान,adjectives,adj,easy,aasan
+मुश्किल,adjectives,adj,difficult,mushkil
+ख़ाली,adjectives,adj,empty,khali
+भरा,adjectives,adj,full,bhra

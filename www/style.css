@@ -1,0 +1,97 @@
+/* www/style.css */
+:root {
+  --cat-builder: #eee;
+  --cat-pronouns: #60a5fa;
+  --cat-verbs: #34d399;
+  --cat-ghalib: #f472b6;
+  --cat-adjectives:#f59e0b;
+}
+
+body { background: #fafafa; }
+
+#board {
+  position: relative;
+  height: 85vh;
+  min-height: 480px;
+  background: #f3f4f6;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  overflow: hidden;           /* keep tiles inside */
+}
+
+/* A dashed line at 25% height in the board */
+#board .clear-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 25%;                 /* quarter way up */
+  border-top: 2px dashed #cccccc;
+  z-index: 2;              /* above tiles */
+  pointer-events: none;     /* ignore clicks/drags */
+}
+
+/* Tiles */
+.tile {
+  position: absolute;
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  cursor: move;
+  user-select: none;
+  white-space: normal;        /* allow wrapping for narrow boards */
+  word-break: break-word;
+  font-size: 14px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.06);
+  max-width: calc(100% - 20px); /* avoid overflow */
+}
+
+.tile.bank { opacity: 0.92; }
+
+/* Styled tooltip for tiles */
+.tile-tooltip {
+  z-index: 9999;                 /* above tiles */
+  font-size: 13px;
+  line-height: 1.3;
+  color: #111827;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 6px 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+  max-width: 260px;
+  white-space: normal;           /* allow wrapping for longer glosses */
+}
+
+/* Category accents */
+
+/* Sidebar swatches next to each category */
+#cats .shiny-options-group .checkbox label span{
+  display: infline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Colour dot */
+#cats .shiny-options-group .checkbox label span::after{
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1px solid rgba(0,0,0,.15);
+  /* background: #ccc; */
+} 
+
+/* #cats input[value="any"] + span::after { background: #bbb; } */
+#cats input[value="builder"] + span::after { background: var(--cat-builder); }
+.tile.builder   { border-color: var(--cat-builder); }
+#cats input[value="pronouns"] + span::after { background: var(--cat-pronouns); }
+.tile.pronouns  { border-color: var(--cat-pronouns); }
+#cats input[value="verbs"] + span::after { background: var(--cat-verbs); }
+.tile.verbs     { border-color: var(--cat-verbs); }
+#cats input[value="adjectives"] + span::after { background: var(--cat-adjectives); }
+.tile.adjectives{ border-color: var(--cat-adjectives); }
+#cats input[value="ghalib"] + span::after { background: var(--cat-ghalib); }
+.tile.ghalib    { border-color: var(--cat-ghalib); }
